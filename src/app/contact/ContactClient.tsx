@@ -48,15 +48,23 @@ export default function ContactClient() {
             transition={{ delay: 0.4 }}
             className="mt-8 p-5 rounded-xl bg-surface border border-white/5"
           >
-            <div className="font-mono text-xs text-text-muted uppercase tracking-wider mb-2">
+            <div className="font-mono text-xs text-text-muted uppercase tracking-wider mb-3">
               Quick Contact
             </div>
-            <a
-              href="mailto:priyanshisehra407@gmail.com"
-              className="text-sm text-text hover:text-accent transition-colors"
-            >
-              priyanshisehra407@gmail.com
-            </a>
+            <div className="flex flex-col gap-2">
+              <a
+                href="mailto:priyanshisehra407@gmail.com"
+                className="text-sm text-text hover:text-accent transition-colors"
+              >
+                priyanshisehra407@gmail.com
+              </a>
+              <a
+                href="tel:+918572877275"
+                className="text-sm text-text hover:text-accent transition-colors"
+              >
+                +91 85728 77275
+              </a>
+            </div>
           </motion.div>
         </div>
 

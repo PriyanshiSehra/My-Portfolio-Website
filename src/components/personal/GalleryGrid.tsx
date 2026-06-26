@@ -12,7 +12,7 @@ import SectionHeading from "@/components/shared/SectionHeading";
 */
 const placeholderItems = [
   { id: 1, label: "", accent: "#f472b6", span: "col-span-2 row-span-2", src: "/images/gallery/WhatsApp Image 2026-06-25 at 3.12.46 AM.jpeg" },
-  { id: 2, label: "", accent: "#f9a8d4", span: "", src: "/images/gallery/WhatsApp Image 2026-06-25 at 2.35.39 AM.jpeg" },
+  { id: 2, label: "", accent: "#f9a8d4", span: "", src: "/images/gallery/WhatsApp Image 2026-06-25 at 2.35.39 AM (1).jpeg" },
   { id: 3, label: "", accent: "#a78bfa", span: "", src: "/images/gallery/WhatsApp Image 2026-06-25 at 2.35.37 AM.jpeg" },
   { id: 4, label: "", accent: "#6ee7b7", span: "col-span-2", src: "/images/gallery/WhatsApp Image 2026-06-25 at 4.09.53 AM (1).jpeg" },
   { id: 5, label: "", accent: "#fbbf24", span: "", src: "/images/gallery/WhatsApp Image 2026-06-25 at 4.17.13 AM.jpeg" },

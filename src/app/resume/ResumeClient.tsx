@@ -33,6 +33,41 @@ export default function ResumeClient() {
         </a>
       </motion.div>
 
+      {/* Embedded PDF resume */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.15 }}
+        className="mb-16"
+      >
+        <div className="rounded-2xl overflow-hidden border border-white/10 bg-surface shadow-2xl shadow-black/40">
+          <object
+            data="/resume.pdf#view=FitH"
+            type="application/pdf"
+            className="w-full h-[88vh]"
+            aria-label="Priyanshi Sehra resume PDF"
+          >
+            <iframe
+              src="/resume.pdf"
+              className="w-full h-[88vh]"
+              title="Priyanshi Sehra resume PDF"
+            />
+          </object>
+        </div>
+        <p className="text-xs text-text-muted mt-3 text-center font-mono">
+          Can&apos;t see the PDF?{" "}
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent hover:underline"
+          >
+            Open it in a new tab
+          </a>
+          .
+        </p>
+      </motion.div>
+
       {/* Education */}
       <motion.section
         initial={{ opacity: 0, y: 30 }}
@@ -108,20 +143,23 @@ export default function ResumeClient() {
           Experience & Certifications
         </h2>
         <div className="space-y-3">
-          {timeline.filter((e) => e.type !== "education").map((entry) => (
+          {timeline.filter((e) => e.id !== "iit-jammu").map((entry) => (
             <div
               key={entry.id}
               className="p-4 rounded-lg bg-surface border border-white/5"
             >
-              <div className="flex items-start justify-between">
+              <div className="flex items-start justify-between gap-4">
                 <div>
                   <div className="font-semibold text-sm">{entry.title}</div>
                   <div className="text-xs text-text-secondary">
                     {entry.organization}
                   </div>
                 </div>
-                <span className="text-xs font-mono text-text-muted shrink-0 ml-4">
-                  {entry.dateLabel}
+                <span
+                  className="text-[10px] font-mono uppercase tracking-wider shrink-0 px-2 py-0.5 rounded-full"
+                  style={{ color: entry.color, backgroundColor: entry.color + "14" }}
+                >
+                  {entry.tag}
                 </span>
               </div>
             </div>

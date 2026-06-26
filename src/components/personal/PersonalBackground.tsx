@@ -2,6 +2,7 @@
 
 import { useRef, useEffect, type ReactNode } from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
+import CometField from "@/components/shared/CometField";
 
 /* ──────────────────────────────────────────────────────────
    Personal background — dreamy, cosmic, expressive & ALIVE.
@@ -86,9 +87,9 @@ function StarCanvas() {
         r: rand(0.5, 1.9),
         baseA: rand(0.3, 0.95),
         phase: Math.random() * Math.PI * 2,
-        twSpeed: rand(0.5, 1.7),
-        dx: rand(-0.06, 0.06),
-        dy: rand(-0.07, -0.015),
+        twSpeed: rand(0.8, 2.4),
+        dx: rand(-0.14, 0.14),
+        dy: rand(-0.2, -0.05),
         color: pickColor(),
         glow: i % 11 === 0, // ~9% are bright glowing stars
       }));
@@ -99,9 +100,9 @@ function StarCanvas() {
         r: rand(0.3, 0.9),
         baseA: rand(0.06, 0.22),
         phase: Math.random() * Math.PI * 2,
-        twSpeed: rand(0.2, 0.8),
-        dx: rand(-0.04, 0.04),
-        dy: rand(-0.05, 0.01),
+        twSpeed: rand(0.3, 1.1),
+        dx: rand(-0.1, 0.1),
+        dy: rand(-0.13, 0.02),
         color: pickColor(),
         glow: false,
       }));
@@ -411,6 +412,9 @@ export default function PersonalBackground() {
 
       {/* ── Stars, dust & constellations ─────────────────────── */}
       <StarCanvas />
+
+      {/* ── Shooting comets (warm pink-violet tint) ──────────── */}
+      <CometField rgb="255,150,205" headRgb="255,228,242" maxComets={4} minMs={1800} maxMs={4500} />
 
       {/* ── Ambient glow sphere + orbit rings (right side) ───── */}
       <motion.div

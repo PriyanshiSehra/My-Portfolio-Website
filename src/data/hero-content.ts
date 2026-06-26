@@ -39,7 +39,7 @@ export const proHeroSlides: HeroSlide[] = [
 export const personalHeroSlides: HeroSlide[] = [
   {
     id: "per-1",
-    image: "/images/gallery/WhatsApp Image 2026-06-25 at 2.55.43 AM.jpeg",
+    image: "/images/gallery/WhatsApp Image 2026-06-25 at 2.35.39 AM.jpeg",
     title: "",
     caption: "click",
     gradient: "from-pink-500/30 via-rose-500/20 to-violet-500/30",
