@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { motion } from "framer-motion";
 import type { Project } from "@/data/projects";
 import { formatDate } from "@/lib/utils";
@@ -18,7 +17,11 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.5, delay: index * 0.1 }}
     >
-      <Link href={`/professional/projects/${project.slug}`}>
+      <a
+        href={project.github || `/professional/projects/${project.slug}`}
+        target={project.github ? "_blank" : undefined}
+        rel={project.github ? "noopener noreferrer" : undefined}
+      >
         <div className="group relative h-full rounded-xl border border-white/5 bg-surface overflow-hidden hover:border-pro/30 transition-all duration-300">
           <div className="aspect-[16/8] relative overflow-hidden bg-surface-alt">
             <div className="absolute inset-0 bg-gradient-to-br from-pro/20 via-accent/10 to-transparent" />
@@ -61,7 +64,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
             </div>
           </div>
         </div>
-      </Link>
+      </a>
     </motion.div>
   );
 }

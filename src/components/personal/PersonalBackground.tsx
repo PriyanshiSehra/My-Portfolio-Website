@@ -414,7 +414,7 @@ export default function PersonalBackground() {
       <StarCanvas />
 
       {/* ── Shooting comets (warm pink-violet tint) ──────────── */}
-      <CometField rgb="255,150,205" headRgb="255,228,242" maxComets={4} minMs={1800} maxMs={4500} />
+      <CometField rgb="255,150,205" headRgb="255,228,242" maxComets={5} minMs={800} maxMs={2200} />
 
       {/* ── Ambient glow sphere + orbit rings (right side) ───── */}
       <motion.div

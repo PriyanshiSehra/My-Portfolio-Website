@@ -36,6 +36,7 @@ export const projects: Project[] = [
     date: "2025-11",
     featured: true,
     image: "/images/placeholders/project-ai.svg",
+    github: "https://github.com/PriyanshiSehra/MovieRecommender",
     highlights: [
       "Analysed 2,000+ movie records",
       "Content-based filtering with cosine similarity",
@@ -55,7 +56,7 @@ export const projects: Project[] = [
     date: "2025-11",
     featured: true,
     image: "/images/placeholders/project-web.svg",
-    github: "#",
+    github: "https://github.com/PriyanshiSehra/weather-app",
     highlights: [
       "Real-time API integration with <2s response",
       "Tested across 50+ location-based queries",
